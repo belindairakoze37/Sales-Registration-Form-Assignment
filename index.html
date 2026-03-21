@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/salesRegistration.css" />
+  </head>
+  <style></style>
+  <body>
+    <div class="container">
+      <div class="sidebar">
+        <div class="grey">
+            <div class="circle"></div>
+            <div class="home">
+                <p>Your full Name</p>
+                <p>Role in the system</p>
+            </div>
+        </div>
+        <div>
+        <div>
+          <a href="dashboard.html">Dashboard</a>
+        </div>
+        <div>
+          <a href="SupplierRegistration.html">Supplier Management</a>
+        </div>
+        <div>
+          <a href="SalesRegistration.html">Sales Management</a>
+        </div>
+        <div>
+            <a href="stockManagement.html">Stock Management</a>
+        </div>
+        <div>
+            <a href="transportmanagement.html">Transport Management</a>
+      </div>
+      </div>
+      </div>
+      <div class="content">
+        <form action="">
+          <!-- section 1 -->
+          <section>
+            <h1>Sales Registraction</h1>
+            <div class="input-container">
+              <div class="input-section">
+                <label for="salesdate ">Sales Date</label>
+                <input type="date" />
+              </div>
+              <div class="input-section">
+                <label for="salesperson">Sales Person</label>
+                <select name="" id="">
+                  <option value="">Select a representative</option>
+                  <option value="1">Belinda Irakoze</option>
+                  <option value="2">Mary Namugga</option>
+                  <option value="3">Esther Nansubuga</option>
+                </select>
+              </div>
+            </div>
+          </section>
+          <!-- section 2 -->
+          <section>
+            <h2>Customer Details</h2>
+            <div class="input-container">
+              <div class="input-section">
+                <label for="fullname">Full Name</label>
+                <input type="text" placeholder="Enter full name" />
+              </div>
+              <div class="input-section">
+                <label for="phonenumber">Phone Number</label>
+                <input type="phone number" placeholder="Enter  phone number" />
+              </div>
+            </div>
+          </section>
+          <!-- section 3 -->
+          <section>
+            <div class="input-container">
+              <div class="input-section">
+                <label for="email">Email</label>
+                <input type="email" placeholder="Enter  email" />
+              </div>
+              <div class="input-section">
+                <label for="Customer">Customer Type </label>
+                <select name="" id="">
+                  <option value="">Select customer type</option>
+                  <option value="1">New customers</option>
+                  <option value="2">Return customers</option>
+                  <option value="3">Loyal customers</option>
+                  <option value="4">Discount Customer</option>
+                  <option value="5">Need Based Customers</option>
+                </select>
+              </div>
+            </div>
+          </section>
+          <!-- section 4 -->
+          <section>
+            <h2>Items</h2>
+            <div class="input-container">
+              <div class="input-section">
+                <label for="pdtid">Pdt Id</label>
+                <input type="textarea" placeholder="Pdt ID" />
+              </div>
+              <div class="input-section">
+                <label for="quantity">Quantity</label>
+                <input type="number" />
+              </div>
+              <div class="input-section">
+                <label for="unitprice">Unit price</label>
+                <input type="currency" />
+              </div>
+            </div>
+          </section>
+         <!-- section 5 -->
+          <section>
+            <div class="input-container">
+              <div class="input-section">
+                <label for="pdtid">Pdt Id</label>
+                <input type="text" placeholder="Pdt ID" />
+              </div>
+              <div class="input-section">
+                <label for="quantity">Quantity</label>
+                <input type="text" />
+              </div>
+              <div class="input-section">
+                <label for="unitprice">Unit Price</label>
+                <input type="currency" />
+              </div>
+            </div>
+          </section>
+          <br /><br /><br />
+          <!-- section 6 -->
+              <div class="final">
+                <button type="reset" class="tree">Cancel</button>
+                <button for="Submit" class="green">Submit</button>
+              </div>
+        </form>
+      
+    </div>
+  </body>
+</html>
